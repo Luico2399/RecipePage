@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+
+body { 
+    background-color: hsl(30, 54%, 90%);
+    font-family: "Young Serif";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    min-width: 100vh;
+}
+
+.container { 
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    padding: 40px;
+    width: 700px;
+    text-align: center;
+}
+
+.img-food {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h1{
+    text-align: left;
+    margin: 0 0 20px 0;
+}
+
+p{
+    text-align: left;
+    color: hsl(30, 10%, 34%);
+    margin: 0 0 20px 0;
+}
+
+.card {
+
+    background-color: hsl(330, 100%, 98%);
+    text-align:justify ;
+    padding: 24px 28px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.card h3{
+    color: hsl(332, 51%, 32%);
+}
+
+h2 {
+    text-align: left;
+    color: hsl(14, 45%, 36%);
+}
+
+ul { 
+    text-align: left;
+    color: hsl(30, 10%, 34%);
+    padding: 25px;
+    margin: 0 0 0 0;
+
+}
+
+ol {
+    text-align: left;
+    color: hsl(30, 10%, 34%);
+    padding: 25px;
+    margin: 0 0 0 0;
+}
+
+table { 
+    width: 100%;
+    border-collapse: collapse;
+}
+
+tr {
+    border-bottom: 1px solid rgb(218, 215, 211);
+    padding: 10px;
+    font-weight: 700;
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+
+td {
+    padding: 12px 32px;
+    text-align: left;
+}
+
+.nutrition-label{
+    color: hsl(30, 10%, 34%);
+}
+
+.nutrition-value{
+    color: hsl(14, 45%, 36%);
+}
+
+
